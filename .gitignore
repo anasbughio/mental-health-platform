@@ -4,10 +4,6 @@
 node_modules/
 npm-debug.log
 yarn-error.log
-.env
-.env.local
-.env.development
-.env.production
 coverage/
 
 # =========================
@@ -41,6 +37,9 @@ override.tf.json
 # 4. OS & Editor Files
 # =========================
 .DS_Store
-.vscode/
 .idea/
 *.swp
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
